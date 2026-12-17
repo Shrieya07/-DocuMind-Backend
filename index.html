@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DocuMind AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="logo">D</div>
+      <div><h1>DocuMind AI</h1><p>Your documents, understood.</p></div>
+      <span class="badge">AI DOCUMENT ASSISTANT</span>
+    </header>
+    <section class="intro">
+      <p class="eyebrow">ASK YOUR DOCUMENTS</p>
+      <h2>Find answers in your files.</h2>
+      <p>Upload a document and chat with its contents using AI-powered search.</p>
+    </section>
+    <section class="panel">
+      <h3>1. Upload a document</h3>
+      <label class="dropzone" for="file">
+        <div class="upload-icon">↑</div>
+        <strong>Choose a PDF, TXT or MD file</strong>
+        <span>Maximum file size: 10 MB</span>
+        <input id="file" type="file" accept=".pdf,.txt,.md">
+      </label>
+      <button id="uploadBtn" class="primary">Upload document</button>
+      <p id="uploadStatus" class="status">No document uploaded yet.</p>
+    </section>
+    <section class="panel chat-panel">
+      <h3>2. Ask a question</h3>
+      <div id="messages" class="messages">
+        <div class="bubble assistant">Hi! Upload a document first. Then ask me anything about it.</div>
+      </div>
+      <form id="chatForm">
+        <input id="question" type="text" placeholder="Ask something about your document..." autocomplete="off">
+        <button class="primary" type="submit">Send</button>
+      </form>
+      <button id="clearBtn" class="text-button">Clear uploaded document data</button>
+    </section>
+    <footer>Built with Node.js, Gemini AI and Retrieval-Augmented Generation (RAG).</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
